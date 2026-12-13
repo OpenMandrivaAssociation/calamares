@@ -14,7 +14,7 @@
 Summary:	Distribution-independent installer framework
 Name:		calamares
 Version:	3.4.3
-Release:	%{?beta:0.%{beta}.}%{?git:0.%{git}.}5
+Release:	%{?beta:0.%{beta}.}%{?git:0.%{git}.}6
 %if 0%{?git:1}
 Source0:	https://codeberg.org/Calamares/calamares/archive/calamares.tar.gz
 %else
